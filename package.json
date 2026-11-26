@@ -1,0 +1,1 @@
+{"description":"Writes one funny sign for a haunted server room door to /output/entry.txt","license":"MIT","main":"main.ts","name":"haunted-server-room-sign","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
